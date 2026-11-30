@@ -1,67 +1,132 @@
-# eza: options for TAB in Limpet 0.14.0 or later.
+# eza: options for TAB in Limpet 0.14.0 or later; descriptions (#:) for 0.16.0 or later.
 # Made from eza's completions/fish/eza.fish with Limpet's tools/completions/from-fish.py.
 option --version -v
+#: Show version of eza
 option --help
+#: Show list of command-line options
 option --oneline -1
+#: Display one entry per line
 option --long -l
+#: Display extended file metadata as a table
 option --grid -G
+#: Display entries in a grid
 option --across -x
+#: Sort the grid across, rather than downwards
 option --recurse -R
+#: Recurse into directories
 option --tree -T
+#: Recurse into directories as a tree
 option --dereference -X
+#: Dereference symbolic links when displaying file information
 option --classify -F
+#: Display type indicator by file names
 option --color --colour always auto automatic never
+#: When to use terminal colours
 option --color-scale --colour-scale all age size
+#: Highlight levels 'field' distinctly
 option --color-scale-mode --colour-scale-mode fixed gradient
+#: Use gradient or fixed colors in --color-scale
 option --icons always auto automatic never
+#: When to display icons
 option --no-quotes
+#: Don't quote file names with spaces
 option --short-nix
+#: Abbreviate Nix store hashes in file names and paths
 option --hyperlink always auto automatic never
+#: When to display entries as hyperlinks
 option --follow-symlinks
+#: Drill down into symbolic links that point to directories
 option --absolute on follow off
+#: Display entries with their absolute path
 option --smart-group
+#: Only show group if it has a different name from owner
 option --group-directories-first
+#: Sort directories before other files
 option --group-directories-last
+#: Sort directories after other files
 option --git-ignore
+#: Ignore files mentioned in '.gitignore'
 option --all -a
+#: Show hidden and 'dot' files. Use this twice to also show the '.' and '..'
 option --almost-all -A
+#: Equivalent to --all; included for compatibility with `ls -A`
 option --treat-dirs-as-files -d
+#: List directories like regular files
 option --level -L 1 2 3 4 5 6 7 8 9
+#: Limit the depth of recursion
 option --code lines percent both
+#: Summarise lines of code by language
 option --width -w
+#: Limits column output of grid, 0 implies auto-width
 option --reverse -r
+#: Reverse the sort order
 option --sort -s accessed age changed created date ext Ext extension Extension filename Filename inode modified name Name newest none oldest size time type
+#: Which field to sort by
 option --ignore-glob -I <file>
+#: Ignore files that match these glob patterns
 option --only-dirs -D
+#: List only directories
 option --only-files -f
+#: List only files
 option --show-symlinks
+#: Explicitly show symbolic links (For use with --only-dirs | --only-files)
 option --no-symlinks
+#: Do not show symbolic links
 option --binary -b
+#: List file sizes with binary prefixes
 option --bytes -B
+#: List file sizes in bytes, without any prefixes
 option --group -g
+#: List each file's group
 option --header -h
+#: Add a header row to each column
 option --links -H
+#: List each file's number of hard links
 option --inode -i
+#: List each file's inode number
 option --loc lines percent both
+#: Add lines-of-code and language columns
 option --blocksize -S
+#: List each file's size of allocated file system blocks
 option --time -t modified changed accessed created
+#: Which timestamp field to list
 option --modified -m
+#: Use the modified timestamp field
 option --numeric -n
+#: List numeric user and group IDs.
 option --changed
+#: Use the changed timestamp field
 option --accessed -u
+#: Use the accessed timestamp field
 option --created -U
+#: Use the created timestamp field
 option --time-style default iso long-iso full-iso relative
+#: How to format timestamps
 option --total-size
+#: Show recursive directory size (unix only)
 option --no-permissions
+#: Suppress the permissions field
 option --octal-permissions -o
+#: List each file's permission in octal format
 option --no-filesize
+#: Suppress the filesize field
 option --no-user
+#: Suppress the user field
 option --no-time
+#: Suppress the time field
 option --mounts -M
+#: Show mount details
 option --stdin
+#: When piping to eza. Read file names from stdin
 option --git
+#: List each file's Git status, if tracked
 option --no-git
+#: Suppress Git status
 option --git-repos
+#: List each git-repos status and branch name
 option --git-repos-no-status
+#: List each git-repos branch name (much faster)
 option --extended
+#: List each file's extended attributes and sizes
 option --context -Z
+#: List each file's security context

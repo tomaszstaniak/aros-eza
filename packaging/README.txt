@@ -46,7 +46,8 @@ Notes
   Workbench would.
 - In Limpet 0.14.0 or later, TAB completes eza's options and their
   values: "eza --so" and TAB gives --sort, TAB after it the sort orders.
-  The list is the file Completions/eza in this drawer.
+  Limpet 0.16.0 or later shows the matches in a list and says what each
+  option does. The list is the file Completions/eza in this drawer.
 - Names with bytes that are not valid UTF-8 are shown as \xNN.
 - On AROS One, pipes in the Shell need "Set _mchar @@" first.
 @PI@
